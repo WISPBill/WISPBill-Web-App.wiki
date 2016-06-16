@@ -1,0 +1,1 @@
+A Lead is a potential customer that lacks billing info. If a lead gets billing info even without out any charges they become a customer. 
