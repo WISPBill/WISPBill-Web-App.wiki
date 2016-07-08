@@ -8,7 +8,9 @@ Install Steps
 5. Run php artisan migrate  
 6. Go to https://127.0.0.1/ or whatever address the web server is at  
 7. Click on Register a new membership if this is a clean install (Empty DB) the account you make will default to admin any accounts made on this page after the first will be locked out pending admin approval  
-8. After making an account click on the gears to go to the settings page and modify as needed 
+8. After making an account click on the gears to go to the settings page and modify as needed  
+9. Verify this Cron Job runs every minute `php /path/to/artisan schedule:run >> /dev/null 2>&1
+`
 
-Dependencies  
-[Nmap](https://nmap.org/)
+Dependencies For WISPBill  
+* [Nmap](https://nmap.org/)
